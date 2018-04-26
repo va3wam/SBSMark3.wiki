@@ -1,0 +1,1 @@
+The SBSMark3 has a Java based wifi client which can be used to interact with the SBSMark3 robot. The code base for this remote client is located [here](https://github.com/va3wam/SBSMark3ControlCentre).
