@@ -1,4 +1,3 @@
-# Physical circuit design
 The SBSMark3 features a couple of upgraded components over those used on the original SegbotSTEP as well as the SBSMark2. Here is a summary of the development boards around which the SBSMark3 is built.
  
 * The main SOC is the Adafruit [ESP32 Feather](https://www.adafruit.com/product/3405) 
