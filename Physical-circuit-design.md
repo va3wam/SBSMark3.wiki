@@ -6,3 +6,5 @@ The SBSMark3 features a couple of upgraded components over those used on the ori
 * We have yet to select the stepper motors that will be used
 * The LCD being used is the [Open Smart 1602 LCD Display](http://www.dx.com/p/open-smart-i2c-iic-lcd-1602-blue-display-module-for-arduino-443773#.WuEYiMgh1cA) with an attached I2C controller 
 
+Communication between the ESP32, motor controllers and LCD will be done using an I2C bus, just like we did with the SBSMark2. Unlike the SBSMark-2, which had boards hand built by Doug, the SBSMark3 is going to feature a PCB designed in EagleCAD and machined using our Tormach 770 (which we are in the process of purchasing). 
+
