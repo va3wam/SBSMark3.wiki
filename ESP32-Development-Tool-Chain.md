@@ -18,8 +18,7 @@ Here is the [solution](https://github.com/platformio/platformio-core/issues/543)
 * Notes on FreeRTOS [priorities](https://www.freertos.org/RTOS-task-priority.html)
 ## Wire & WiFi contention on the ESP32
 The following notes capture what was done to stabilize I2C (wire library) and Websockets (WiFi library) to relieve conflicts that made I2C unreliable. 
-'''
-After about 10 minutes I have a completely stable I2C bus going. I essentially made two changes. First I bumped up the I2C process priority from 8 to 24 (max value as configured at this time). Then I put Mutex semaphores around all WiFi and wire calls.
+```After about 10 minutes I have a completely stable I2C bus going. I essentially made two changes. First I bumped up the I2C process priority from 8 to 24 (max value as configured at this time). Then I put Mutex semaphores around all WiFi and wire calls.
 
 At this point things are fine until I use web services at which point things lock up, apparently because of my Mutex Semaphore code. 
 
@@ -29,8 +28,8 @@ I am going to go at this again tomorrow with a clear head to see if in the end a
 
 As a side note, I looked at the behavior of this Mutex macro because of the questions that you were asking me about. The macro to try and grab the semaphore is xSemaphoreTake . Sure enough, you were right, the macro will wait to get the token for as many tickets as specified in the call, at which point it will time out. YoIt returns a value to let you know if it successfully acquired the semaphore. I am not using very good coding practices here as I never check the return value, and because I am using max ticket in all my calls I may be leaving things in an endless loop. 
 
-I should have a bit of time tomorrow before you get here to play with this a bit more. I am not convinced we are out of the woods just yet but at least we have solid I2C stuff going and I think we are on the right track to resolve this, hopefully without needing to wait around for an updated Arduino library.
-'''
+I should have a bit of time tomorrow before you get here to play with this a bit more. I am not convinced we are out of the woods just yet but at least we have solid I2C stuff going and I think we are on the right track to resolve this, hopefully without needing to wait around for an updated Arduino library.```
+
 * Here is a link that shows more about this Mutex semaphore I am going on [about](http://esp32.info/docs/esp_idf/html/d1/d19/group__xSemaphoreTake.html)
 
 # Other tool chain options investigated
