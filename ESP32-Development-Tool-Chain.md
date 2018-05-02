@@ -9,8 +9,7 @@ Here is the [solution](https://github.com/platformio/platformio-core/issues/543)
 
 # PlatformIO 
 * Quick start [link](http://docs.platformio.org/en/latest/ide/vscode.html#quick-start)
-* Configuration [link](https://community.platformio.org/t/the-esp32-platformio-is-a-game-changer/3194
-platformio-is-a-game-changer/3194)
+* Configuration [link](https://community.platformio.org/t/the-esp32-platformio-is-a-game-changer/3194)
 * Platform.io and esp-if [link](http://www.instructables.com/id/Develop-ESP32-With-PlatformIO-IDE/)
 * About [IntelliSense](https://msdn.microsoft.com/en-us/library/hcw1s69b.aspx)
 *** Intellisense is not correct out of the box. Check this [out](https://community.platformio.org/t/the-esp32-)
