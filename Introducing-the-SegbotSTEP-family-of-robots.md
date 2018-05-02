@@ -1,4 +1,4 @@
-# Introduction
+# Overview
 This is the third generation of the SegbotSTEP robot being developed by a couple of tinkering retired guys. Our ultimate goal is to to build a robot that balances on top of a ball with three Omni wheels (referred to as our BallBot). 
 
 ## Our core approach
