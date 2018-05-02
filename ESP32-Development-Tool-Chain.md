@@ -40,23 +40,20 @@ Put notes here
 
 To see some great notes on the Espressif IDE (a.k.a. ESP-IDF) check out this [Handy guide](http://esp-idf.readthedocs.io/en/latest/). Spark has a fun write you can check out [here](https://learn.sparkfun.com/tutorials/esp32-thing-hookup-guide#installing-the-esp32-arduino-core). Here is an excerpt from that link: 
 
+```Installing the ESP32 Arduino Core```
+
+```The pair of Tensilica cores in the ESP32 are Xtensa-based – not your standard ARM or AVR. Fortunately, there is still a GNU compiler available for the ESP32, which opens up a a world of possible development environment (IDE) set ups! The rest of this tutorial covers setting up the Arduino IDE with ESP32 support, and documents a few simple example sketches to help get your WiFi/BLE microcontroller off the ground.```
+
+```In abstracting away a lot of the complicated overhead, the Arduino IDE for the ESP32 also eliminates access to some of the SoC's more advanced features. If you'd like to try your hand at setting up a more advanced tool chain for the ESP32, we recommend checking out Espressif's esp-idf GitHub repository. The esp-idf – short for IoT Development Framework – is Espressif's software development kit (SDK) for the ESP32.```
 '''
-## Installing the ESP32 Arduino Core
 
-The pair of Tensilica cores in the ESP32 are Xtensa-based – not your standard ARM or AVR. Fortunately, there is still a GNU compiler available for the ESP32, which opens up a a world of possible development environment (IDE) set ups! The rest of this tutorial covers setting up the Arduino IDE with ESP32 support, and documents a few simple example sketches to help get your WiFi/BLE microcontroller off the ground.
-
-In abstracting away a lot of the complicated overhead, the Arduino IDE for the ESP32 also eliminates access to some of the SoC's more advanced features. If you'd like to try your hand at setting up a more advanced tool chain for the ESP32, we recommend checking out Espressif's esp-idf GitHub repository. The esp-idf – short for IoT Development Framework – is Espressif's software development kit (SDK) for the ESP32.
-'''
-
-Here is a link for the [Espressif SDK](https://www.espressif.com/en/products/software/esp-sdk/overview)
+* Here is a link for the [Espressif SDK](https://www.espressif.com/en/products/software/esp-sdk/overview)
 
 ## Arduino Null Pointers
 Coding trick. When calling ISRs and defining threads you may need to define a null pointer. You can use this syntax
-'''
-#define NULL 0
-'''
+```#define NULL 0```
 
-Explanation for the above can be found [here](https://stackoverflow.com/questions/18781514/correct-way-of-defining-null-and-null-pointer?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
+Explanation for the above can be found [HERE](https://stackoverflow.com/questions/18781514/correct-way-of-defining-null-and-null-pointer?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
 
 ### Programming guide
 Here is a [programming guide](https://esp-idf.readthedocs.io/en/latest/)
