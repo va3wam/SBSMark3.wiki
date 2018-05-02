@@ -2,7 +2,7 @@ This page documents the tool chain we are using to develop the SBSMark3 robot. W
 
 # Visual Studio Code
 
-##Visual studio errors #543 
+## Visual studio errors #543 
 When using VS as an IDE and compiling gcc/g++ projects such as for ESP8266, VS Intellisense puts out errors. These are all related to differences between VS idea of c/c++ and those of gcc/Clang. Eg. asm, attribute etc. The actual compile works fine.
 I propose enhancing the visualstudio .tpl file to include NMakeForceInclude node in the generated .vxcproj file. This item should point to an include file that is part of the platformio package somewhere.
 Here is the [solution](https://github.com/platformio/platformio-core/issues/543) to this issue.
