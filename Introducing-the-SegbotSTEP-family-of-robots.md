@@ -1,5 +1,5 @@
 # Overview
-This is the third generation of the SegbotSTEP robot being developed by a couple of tinkering retired guys. Our ultimate goal is to to build a robot that balances on top of a ball with three Omni wheels (referred to as our BallBot). 
+This is the third generation of the SegbotSTEP robot being developed by a couple of tinkering retired guys. Our ultimate goal is to build a robot that balances on top of a ball with three Omni wheels (referred to as our BallBot). 
 
 ## Our core approach
 After a spirited attempt at building a BallBot (see history below), we realized that this was going to be a bigger challenge then we thought. To that end we have determined to build a two wheeled balancing robot. We have elected to drive the robot with stepper motors. We are incorporating our learning into successive versions of robot chassis with the aim of being able to conduct comparisons between versions of the robot, as well as to have something on hand to show off. We expect to create a small number of these two wheeled balancing robots which we will refer to as the SegbotSTEP family of robots. Each successive version of the robot will be assigned a designation like Mark-X. Each generation of robot has its own repository and associated wiki and project tasks managed within Github.  
