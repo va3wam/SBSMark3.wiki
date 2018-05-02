@@ -45,7 +45,6 @@ To see some great notes on the Espressif IDE (a.k.a. ESP-IDF) check out this [Ha
 ```The pair of Tensilica cores in the ESP32 are Xtensa-based – not your standard ARM or AVR. Fortunately, there is still a GNU compiler available for the ESP32, which opens up a a world of possible development environment (IDE) set ups! The rest of this tutorial covers setting up the Arduino IDE with ESP32 support, and documents a few simple example sketches to help get your WiFi/BLE microcontroller off the ground.```
 
 ```In abstracting away a lot of the complicated overhead, the Arduino IDE for the ESP32 also eliminates access to some of the SoC's more advanced features. If you'd like to try your hand at setting up a more advanced tool chain for the ESP32, we recommend checking out Espressif's esp-idf GitHub repository. The esp-idf – short for IoT Development Framework – is Espressif's software development kit (SDK) for the ESP32.```
-'''
 
 * Here is a link for the [Espressif SDK](https://www.espressif.com/en/products/software/esp-sdk/overview)
 
@@ -118,16 +117,12 @@ Can code Mongoose frim within Visual Studio Code. See setup details [here](https
 * Tip: if you already have a c_cpp_properties.json file you need to generate a new one with the command (mos-ide: Generate Mongoose-OS cpp config
 
 * Get the latest Mongoose image as follows:
-'''
-mos update latest
-'''
+```mos update latest```
 
 * Mongoose OS can use the ESP32 WiFi but needs to know the access point SSID and password. We can set this from the command line using:
 
-'''
-$ mos wifi <SSID> <PASSWORD>
-mos wifi SHAW-546F30 2511770F2849
-'''
+```$ mos wifi <SSID> <PASSWORD>```
+```mos wifi SHAW-546F30 2511770F2849```
 
 ### Connecting to connected ESP32 
 * export MOS_PORT=/dev/cu.SLAB_USBtoUART
@@ -136,12 +131,11 @@ mos wifi SHAW-546F30 2511770F2849
 * Create a directory under /Documents/ESP32/mongoose
 * Run: mos init --arch esp32
   This will populate the current directory with: 
-'''
-• ./mos.yml
-  • ./fs
-  • ./src/main.c
-  • ./src/conf_schema.yaml
-'''
+```./mos.yml```
+```./fs```
+```./src/main.c```
+```./src/conf_schema.yaml```
+
 * Open Folder in Visual Studio
 * Go into settings.json and edit "files.autoSave": "off" to "onFocusChange"
 * Write code
